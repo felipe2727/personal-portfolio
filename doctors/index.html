@@ -116,15 +116,7 @@ nav .btn { min-height:40px; padding:0 18px; font-size:14px; }
 .who { margin-top:40px; color:var(--muted); }
 .who b { color:var(--ink); font-weight:600; }
 
-.contact { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start; }
-.contact p { color:var(--muted); margin-bottom:20px; }
-form { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px; display:grid; gap:14px; }
-label.f { display:grid; gap:6px; font-size:14px; font-weight:600; }
-input,select { font:inherit; font-size:16px; min-height:48px; padding:0 14px; border:1.5px solid var(--line); border-radius:12px; background:#fff; color:var(--ink); width:100%; }
-input:focus,select:focus { outline:none; border-color:var(--ink); }
-.consent { display:flex; gap:10px; font-size:13px; color:var(--muted); line-height:1.45; }
-.consent input { width:18px; height:18px; min-height:0; margin-top:2px; flex:0 0 18px; }
-form .btn { width:100%; }
+.contact p { color:var(--muted); margin-bottom:20px; max-width:640px; }
 
 details { border-top:1px solid var(--line); padding:18px 0; }
 details:last-child { border-bottom:1px solid var(--line); }
@@ -147,7 +139,7 @@ body.kc-open .wa-float { display:none; }
 
 @media (max-width:860px) {
   .clients { grid-template-columns:1fr 1fr; }
-  .plans,.contact { grid-template-columns:1fr; }
+  .plans { grid-template-columns:1fr; }
 }
 @media (max-width:640px) {
   section { padding:52px 0; }
@@ -271,31 +263,10 @@ fbq('track', 'PageView');
 </div></section>
 
 <section id="aplica" style="padding-top:0"><div class="wrap contact">
-  <div>
-    <p class="eyebrow">Contacto</p>
-    <h2>¿Prefieres que te llamemos?</h2>
-    <p>Déjanos tus datos y te contactamos en menos de 24 horas hábiles.</p>
-    <a class="btn btn-wa wa-link" data-plan="general" data-loc="contact" href="https://wa.me/34617172451"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa"/></svg>O escríbenos ya</a>
-  </div>
-  <form id="lead-form" action="https://api.web3forms.com/submit" method="POST">
-    <input type="hidden" name="access_key" value="7ebeb2a7-c4f7-46e1-ac9e-f435634b99b4">
-    <input type="hidden" name="subject" value="Nuevo lead — kentro-ai.com/doctors">
-    <input type="hidden" name="from_name" value="Kentro AI Web">
-    <input type="hidden" name="redirect" value="https://www.kentro-ai.com/gracias?from=doctors&lead=ok">
-    <input type="hidden" name="politica_datos" value="Política de Tratamiento de Datos v1.0 (kentro-ai.com/privacidad)">
-    <input type="hidden" name="fecha_autorizacion" id="fecha-autorizacion" value="">
-    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
-    <label class="f">Nombre<input name="nombre" type="text" required autocomplete="name"></label>
-    <label class="f">Celular<input name="celular" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000"></label>
-    <label class="f">Correo<input name="email" type="email" required autocomplete="email"></label>
-    <label class="f">¿Qué necesitas?<select name="necesidad" id="f-plan">
-      <option value="Plan Mensual">Plan Mensual ($1.200.000)</option>
-      <option value="Plan Personalizado">Plan Personalizado</option>
-      <option value="Aún no lo sé">Aún no lo sé</option>
-    </select></label>
-    <label class="consent"><input type="checkbox" name="consentimiento" value="Sí" required><span>Autorizo a Kéntro a tratar mis datos para responder a mi solicitud, según la <a href="/privacidad" target="_blank">política de tratamiento de datos</a>.</span></label>
-    <button class="btn btn-dark" type="submit" id="f-submit">Enviar</button>
-  </form>
+  <p class="eyebrow">Contacto</p>
+  <h2>Hablemos por WhatsApp</h2>
+  <p>Cuéntanos qué necesitas y te respondemos en horario laboral (lunes a viernes).</p>
+  <a class="btn btn-wa wa-link" data-plan="general" data-loc="contact" href="https://wa.me/34617172451"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#wa"/></svg>Escríbenos por WhatsApp</a>
 </div></section>
 
 <section id="preguntas" style="padding-top:0"><div class="wrap">
@@ -361,19 +332,6 @@ fbq('track', 'PageView');
     });
   });
 
-  var form = document.getElementById('lead-form');
-  form.addEventListener('submit', function () {
-    document.getElementById('fecha-autorizacion').value = new Date().toISOString();
-    var plan = document.getElementById('f-plan').value;
-    dl.push({ event: 'generate_lead', form_location: 'doctors', plan: plan });
-    if (typeof fbq === 'function') fbq('track', 'Lead', { content_name: plan });
-    var btn = document.getElementById('f-submit'); btn.textContent = 'Enviando…'; btn.disabled = true;
-    try {
-      var payload = Object.fromEntries(new FormData(form).entries());
-      ['access_key','botcheck','redirect','from_name','subject'].forEach(function (k) { delete payload[k]; });
-      fetch('/api/doctors', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }).catch(function () {});
-    } catch (e) {}
-  });
 })();
 </script>
 <script src="/cookie-consent.js" defer></script>
