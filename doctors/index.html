@@ -104,15 +104,6 @@ nav .btn { min-height:40px; padding:0 18px; font-size:14px; }
 .stat b em { font-style:normal; color:var(--red); }
 .stat small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
 
-.anims { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:720px; }
-.anim { background:var(--card); border:1px solid var(--line); border-radius:20px; overflow:hidden; margin:0; }
-.anim .pic { position:relative; aspect-ratio:4/5; background:#ddd; }
-.anim .pic img { width:100%; height:100%; object-fit:cover; display:block; }
-.anim .chip { position:absolute; top:12px; left:12px; background:var(--ink); color:#fff; font-family:'Oxanium',system-ui,sans-serif; font-weight:600; font-size:12px; letter-spacing:.06em; padding:5px 10px; border-radius:999px; }
-.anim figcaption { padding:18px 20px 22px; }
-.anim h3 { font-size:19px; margin-bottom:6px; }
-.anim p { color:var(--muted); font-size:15px; }
-
 .plans { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .plan { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:32px; display:flex; flex-direction:column; }
 .plan.main { border:2px solid var(--ink); }
@@ -164,7 +155,6 @@ body.kc-open .wa-float { display:none; }
   nav .links a:not(.btn) { display:none; }
   .hero .ctas .btn { width:100%; }
   .work .vid { flex-basis:44vw; }
-  .anims { grid-template-columns:1fr; }
   .steps { grid-template-columns:1fr; }
   .plan { padding:24px; }
   .client { padding:12px; gap:10px; }
@@ -244,21 +234,6 @@ fbq('track', 'PageView');
     <div class="vid"><video preload="none" playsinline controls poster="/assets/avatars/poster-fmt-rodilla.jpg" src="/assets/avatars/fmt-rodilla.mp4"></video><button type="button" aria-label="Reproducir ejemplo de reel"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
     <div class="vid"><video preload="none" playsinline controls poster="/assets/avatars/poster-fmt-qa.jpg" src="/assets/avatars/fmt-qa.mp4"></video><button type="button" aria-label="Reproducir ejemplo de reel"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
     <div class="vid"><video preload="none" playsinline controls poster="/assets/avatars/poster-fmt-clay.jpg" src="/assets/avatars/fmt-clay.mp4"></video><button type="button" aria-label="Reproducir ejemplo de reel"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button></div>
-  </div>
-</div></section>
-
-<section id="animaciones" style="padding-top:0"><div class="wrap">
-  <p class="eyebrow">Animaciones</p>
-  <h2>Explica tus tratamientos sin grabar nada</h2>
-  <div class="anims">
-    <figure class="anim">
-      <div class="pic"><span class="chip">252K vistas</span><img src="/assets/avatars/fmt-pixar.jpg" alt="Comparación 3D estilo Pixar — implante vs puente" loading="lazy"></div>
-      <figcaption><h3>Comparaciones 3D estilo Pixar</h3><p>Dos tratamientos frente a frente, explicados en 3D estilo Pixar. Sin tecnicismos — el formato que más se comparte.</p></figcaption>
-    </figure>
-    <figure class="anim">
-      <div class="pic"><img src="/assets/avatars/fmt-macro.jpg" alt="Macro editorial — prótesis de rodilla" loading="lazy"></div>
-      <figcaption><h3>Macro editorial</h3><p>Tus procedimientos paso a paso en macrofotografía editorial. Detalle real con estética de revista.</p></figcaption>
-    </figure>
   </div>
 </div></section>
 
