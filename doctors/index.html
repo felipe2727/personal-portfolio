@@ -23,16 +23,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/asset-014.woff2" as="font" type="font/woff2" crossorigin>
 <title>Agencia de creación de contenido con IA | Kéntro</title>
-<meta name="description" content="Agencia de creación de contenido con inteligencia artificial en Colombia. Plan mensual: 8 reels, 8 piezas gráficas, guiones, textos y reunión mensual por $1.200.000 COP. O un plan a tu medida.">
+<meta name="description" content="Agencia de creación de contenido con inteligencia artificial en Colombia. Plan mensual: 8 reels, 8 piezas gráficas, guiones, textos y reunión mensual por $1.400.000 COP. O un plan a tu medida.">
 <meta property="og:title" content="Agencia de creación de contenido con IA | Kéntro">
-<meta property="og:description" content="8 reels + 8 piezas gráficas al mes, con guiones, textos y reunión mensual. $1.200.000 COP.">
+<meta property="og:description" content="8 reels + 8 piezas gráficas al mes, con guiones, textos y reunión mensual. $1.400.000 COP.">
 <meta property="og:url" content="https://www.kentro-ai.com/doctors">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://www.kentro-ai.com/assets/avatars/char-01.jpg">
 <script type="application/ld+json">[
 {"@context":"https://schema.org","@type":"Organization","@id":"https://www.kentro-ai.com/#organization","name":"Kéntro","url":"https://www.kentro-ai.com/","logo":"https://www.kentro-ai.com/apple-touch-icon.png","sameAs":["https://www.instagram.com/kentro.doctors/"]},
 {"@context":"https://schema.org","@type":"Service","name":"Creación de contenido con IA","serviceType":"Agencia de creación de contenido con inteligencia artificial","provider":{"@id":"https://www.kentro-ai.com/#organization"},"areaServed":[{"@type":"City","name":"Medellín"},{"@type":"City","name":"Bogotá"}],
- "offers":[{"@type":"Offer","name":"Plan Mensual","description":"8 reels, 8 piezas gráficas, guiones, textos y reunión mensual","price":"1200000","priceCurrency":"COP"},{"@type":"Offer","name":"Plan Personalizado","description":"Más reels, piezas, guiones y textos según tu volumen"}]},
+ "offers":[{"@type":"Offer","name":"Plan Mensual","description":"8 reels, 8 piezas gráficas, guiones, textos y reunión mensual","price":"1400000","priceCurrency":"COP"},{"@type":"Offer","name":"Plan Personalizado","description":"Más reels, piezas, guiones y textos según tu volumen"}]},
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
  {"@type":"Question","name":"¿Tengo que grabar algo?","acceptedAnswer":{"@type":"Answer","text":"No es obligatorio. Podemos crear tu avatar con IA con tu cara y tu voz, con tu autorización, o trabajar con el material que ya tienes."}},
  {"@type":"Question","name":"¿Hay permanencia?","acceptedAnswer":{"@type":"Answer","text":"No. El plan es mensual y puedes cancelarlo cuando quieras."}},
@@ -96,6 +96,21 @@ nav .btn { min-height:40px; padding:0 18px; font-size:14px; }
 .vid button svg { width:22px; height:22px; margin-left:3px; fill:var(--ink); }
 .vid.playing button { display:none; }
 
+.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:720px; }
+.stat { border-top:2px solid var(--ink); padding-top:14px; }
+.stat b { display:block; font-family:'Oxanium',system-ui,sans-serif; font-weight:700; font-size:clamp(28px,4.5vw,40px); line-height:1.1; }
+.stat b em { font-style:normal; color:var(--red); }
+.stat small { display:block; color:var(--muted); font-size:14px; margin-top:4px; }
+
+.anims { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:720px; }
+.anim { background:var(--card); border:1px solid var(--line); border-radius:20px; overflow:hidden; margin:0; }
+.anim .pic { position:relative; aspect-ratio:4/5; background:#ddd; }
+.anim .pic img { width:100%; height:100%; object-fit:cover; display:block; }
+.anim .chip { position:absolute; top:12px; left:12px; background:var(--ink); color:#fff; font-family:'Oxanium',system-ui,sans-serif; font-weight:600; font-size:12px; letter-spacing:.06em; padding:5px 10px; border-radius:999px; }
+.anim figcaption { padding:18px 20px 22px; }
+.anim h3 { font-size:19px; margin-bottom:6px; }
+.anim p { color:var(--muted); font-size:15px; }
+
 .plans { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 .plan { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:32px; display:flex; flex-direction:column; }
 .plan.main { border:2px solid var(--ink); }
@@ -148,6 +163,7 @@ body.kc-open .wa-float { display:none; }
   .hero .ctas .btn { width:100%; }
   .work { grid-template-columns:1fr 1fr; }
   .work .vid:nth-child(3) { display:none; }
+  .anims { grid-template-columns:1fr; }
   .steps { grid-template-columns:1fr; }
   .plan { padding:24px; }
   .client { padding:12px; gap:10px; }
@@ -199,6 +215,14 @@ fbq('track', 'PageView');
   <p class="micro">Medellín y Bogotá · Sin permanencia · Primer contenido en 7 días</p>
 </div></section>
 
+<section style="padding-top:0" aria-label="Resultados"><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b><em>+</em>70M</b><small>vistas</small></div>
+    <div class="stat"><b><em>+</em>10</b><small>clientes</small></div>
+    <div class="stat"><b><em>+</em>3</b><small>países</small></div>
+  </div>
+</div></section>
+
 <section id="clientes" style="padding-top:0"><div class="wrap">
   <p class="eyebrow">Clientes en Colombia</p>
   <h2>Ya creamos contenido para</h2>
@@ -219,6 +243,21 @@ fbq('track', 'PageView');
   </div>
 </div></section>
 
+<section id="animaciones" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Animaciones</p>
+  <h2>Explica tus tratamientos sin grabar nada</h2>
+  <div class="anims">
+    <figure class="anim">
+      <div class="pic"><span class="chip">252K vistas</span><img src="/assets/avatars/fmt-pixar.jpg" alt="Comparación 3D estilo Pixar — implante vs puente" loading="lazy"></div>
+      <figcaption><h3>Comparaciones 3D estilo Pixar</h3><p>Dos tratamientos frente a frente, explicados en 3D estilo Pixar. Sin tecnicismos — el formato que más se comparte.</p></figcaption>
+    </figure>
+    <figure class="anim">
+      <div class="pic"><img src="/assets/avatars/fmt-macro.jpg" alt="Macro editorial — prótesis de rodilla" loading="lazy"></div>
+      <figcaption><h3>Macro editorial</h3><p>Tus procedimientos paso a paso en macrofotografía editorial. Detalle real con estética de revista.</p></figcaption>
+    </figure>
+  </div>
+</div></section>
+
 <section id="planes" style="padding-top:0"><div class="wrap">
   <p class="eyebrow">Planes</p>
   <h2>Elige cómo empezar</h2>
@@ -226,7 +265,7 @@ fbq('track', 'PageView');
     <div class="plan main">
       <span class="tag">Recomendado</span>
       <h3>Plan Mensual</h3>
-      <p class="price">$1.200.000 <small>COP / mes</small></p>
+      <p class="price">$1.400.000 <small>COP / mes</small></p>
       <ul>
         <li><b>8 reels</b> editados y listos para publicar</li>
         <li><b>8 piezas gráficas</b> (posts o carruseles)</li>
@@ -297,7 +336,7 @@ fbq('track', 'PageView');
   /* Funnel WhatsApp: cada CTA abre WhatsApp con un mensaje según el plan y envía whatsapp_click {plan, link_location} */
   var MSG = {
     general: 'Hola Kéntro, quiero información sobre la creación de contenido con IA.',
-    mensual: 'Hola Kéntro, quiero el Plan Mensual (8 reels + 8 piezas gráficas, $1.200.000).',
+    mensual: 'Hola Kéntro, quiero el Plan Mensual (8 reels + 8 piezas gráficas, $1.400.000).',
     personalizado: 'Hola Kéntro, quiero cotizar un Plan Personalizado.'
   };
   document.querySelectorAll('.wa-link').forEach(function (a) {
