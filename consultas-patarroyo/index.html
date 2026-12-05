@@ -74,6 +74,7 @@ button:hover { opacity: 0.85; }
     <input type="hidden" name="fuente" value="kentro-ai.com/consultas-patarroyo">
     <input type="hidden" name="politica_datos" value="Política de Tratamiento de Datos v1.0 (kentro-ai.com/privacidad)">
     <input type="hidden" name="fecha_autorizacion" id="fecha-autorizacion" value="">
+    <input type="hidden" name="reel" id="f-reel" value="">
     <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
     <div class="row2">
       <div><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre"></div>
@@ -100,6 +101,10 @@ button:hover { opacity: 0.85; }
 <script>
 (function () {
   try { document.getElementById('fecha-autorizacion').value = new Date().toISOString(); } catch (e) {}
+  try {
+    var p = (new URLSearchParams(window.location.search).get('p') || '').replace(/\D/g, '').slice(0, 30);
+    if (p) document.getElementById('f-reel').value = p;
+  } catch (e) {}
   document.getElementById('consulta-form').addEventListener('submit', function () {
     (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', form_location: 'consultas-patarroyo' });
     if (typeof fbq === 'function') fbq('track', 'Lead');

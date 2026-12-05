@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>
+/* Consent Mode v2: por defecto denegado hasta que el visitante acepte el banner de cookies */
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('kentro-consent');}catch(e){}var g=c==='granted'?'granted':'denied';
+gtag('consent','default',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,wait_for_update:500});})();
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Valoración médica — Kéntro</title>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('consent', (function(){try{return localStorage.getItem('kentro-consent')==='granted'?'grant':'revoke';}catch(e){return 'revoke';}})());
+fbq('init', '1397163875180350');
+fbq('init', '1570364827668416');
+fbq('track', 'PageView');
+</script>
+<!-- End Meta Pixel Code -->
+<style>
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 300 500; font-display: swap; src: url("../assets/asset-012.woff2") format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Oxanium'; font-style: normal; font-weight: 200 800; font-display: swap; src: url("../assets/asset-014.woff2") format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #9b9a99; color: #1a1a1a; font-family: 'Oxanium', sans-serif; -webkit-font-smoothing: antialiased; min-height: 100vh; }
+.noise { position: fixed; inset: 0; opacity: 0.06; pointer-events: none; mix-blend-mode: multiply; background: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='5' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.wrap { max-width: 620px; margin: 0 auto; padding: 70px 20px 80px; position: relative; }
+.logo { font-size: 20px; font-weight: 700; margin-bottom: 44px; }
+.logo span { color: #e63228; }
+.tag { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; color: #a01b15; margin-bottom: 14px; }
+h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 800; line-height: 1.15; letter-spacing: -0.01em; }
+h1 em { font-style: normal; color: #a01b15; }
+.sub { margin-top: 12px; font-size: 16px; font-weight: 500; opacity: 0.75; line-height: 1.6; }
+form { margin-top: 36px; display: flex; flex-direction: column; gap: 14px; }
+label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.14em; color: rgba(26,26,26,0.6); margin-bottom: 7px; text-transform: uppercase; }
+input, select, textarea { width: 100%; background: rgba(255,255,255,0.25); border: 1px solid rgba(26,26,26,0.15); border-radius: 6px; padding: 13px 15px; font-family: 'Oxanium', sans-serif; font-size: 15px; color: #1a1a1a; outline: none; transition: border-color 0.3s; }
+input:focus, select:focus, textarea:focus { border-color: rgba(230,50,40,0.5); }
+textarea { min-height: 140px; resize: vertical; line-height: 1.5; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.consent { display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; font-weight: 500; opacity: 0.8; line-height: 1.5; }
+.consent input { width: auto; margin-top: 3px; }
+.consent a { color: #a01b15; }
+button { font-family: 'JetBrains Mono', monospace; font-size: 14px; padding: 17px 34px; border-radius: 40px; background: #e63228; color: #fff; border: none; cursor: pointer; font-weight: 500; letter-spacing: 0.05em; margin-top: 10px; transition: opacity 0.3s; }
+button:hover { opacity: 0.85; }
+.fine { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: rgba(26,26,26,0.5); text-align: center; margin-top: 6px; line-height: 1.8; }
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<div class="wrap">
+  <div class="logo">Ké<span>.</span></div>
+  <div class="tag">{ VALORACIÓN MÉDICA }</div>
+  <h1>Agenda tu <em>valoración</em> médica</h1>
+  <p class="sub">Déjanos tus datos y te contacta el médico o la clínica indicados para tu caso. Cuéntanos qué te gustaría valorar con total confianza.</p>
+
+  <form id="consulta-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="7ebeb2a7-c4f7-46e1-ac9e-f435634b99b4">
+    <input type="hidden" name="subject" value="Nueva solicitud de valoración — General">
+    <input type="hidden" name="from_name" value="Kentro AI Web">
+    <input type="hidden" name="redirect" value="https://www.kentro-ai.com/gracias?from=valoracion&lead=ok">
+    <input type="hidden" name="fuente" value="kentro-ai.com/valoracion">
+    <input type="hidden" name="politica_datos" value="Política de Tratamiento de Datos v1.0 (kentro-ai.com/privacidad)">
+    <input type="hidden" name="fecha_autorizacion" id="fecha-autorizacion" value="">
+    <input type="hidden" name="reel" id="f-reel" value="">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" aria-hidden="true">
+    <div class="row2">
+      <div><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" required autocomplete="name" placeholder="Tu nombre"></div>
+      <div><label for="f-edad">Edad</label><input id="f-edad" name="edad" type="number" min="18" max="99" required placeholder="35"></div>
+    </div>
+    <div class="row2">
+      <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required autocomplete="email" placeholder="tu@email.com"></div>
+      <div><label for="f-celular">Celular</label><input id="f-celular" name="celular" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+57 300 000 0000"></div>
+    </div>
+    <div class="row2">
+      <div><label for="f-genero">Género</label><select id="f-genero" name="genero" required>
+        <option value="" disabled selected>Selecciona…</option>
+        <option>Mujer</option><option>Hombre</option><option>Otro</option><option>Prefiero no decirlo</option>
+      </select></div>
+      <div><label for="f-ubicacion">Ubicación</label><input id="f-ubicacion" name="ubicacion" type="text" required placeholder="Ciudad, país"></div>
+    </div>
+    <div><label for="f-valorar">¿Qué te gustaría valorar?</label><input id="f-valorar" name="que_valorar" type="text" required placeholder="Ej.: abdomen, rostro, pérdida de peso, dental…"></div>
+    <div><label for="f-comentarios">Comentarios</label><textarea id="f-comentarios" name="comentarios" required placeholder="Cuéntanos tu caso: qué te gustaría consultar, desde cuándo, qué has probado…"></textarea></div>
+    <label class="consent"><input type="checkbox" name="consentimiento" required><span>Doy mi consentimiento explícito para que Kéntro trate mis datos personales — incluidos los datos de salud que yo decida compartir en este formulario — y los comparta únicamente con el médico o la clínica aliada que corresponda a mi solicitud, para que me contacten y agendar mi valoración. Acepto que Kéntro use además estadísticas anónimas y agregadas de estas solicitudes. Todo conforme a la <a href="/privacidad" target="_blank" rel="noopener">Política de Tratamiento de Datos</a>.</span></label>
+    <button type="submit">SOLICITAR MI VALORACIÓN</button>
+    <div class="fine">Sin spam. Tus datos solo se usan para agendar tu valoración.</div>
+  </form>
+</div>
+
+<script>
+(function () {
+  try { document.getElementById('fecha-autorizacion').value = new Date().toISOString(); } catch (e) {}
+  try {
+    var p = (new URLSearchParams(window.location.search).get('p') || '').replace(/\D/g, '').slice(0, 30);
+    if (p) document.getElementById('f-reel').value = p;
+  } catch (e) {}
+  document.getElementById('consulta-form').addEventListener('submit', function () {
+    (window.dataLayer = window.dataLayer || []).push({ event: 'generate_lead', form_location: 'valoracion' });
+    if (typeof fbq === 'function') fbq('track', 'Lead');
+    try {
+      var form = document.getElementById('consulta-form');
+      var payload = Object.fromEntries(new FormData(form).entries());
+      delete payload.access_key; delete payload.botcheck; delete payload.redirect; delete payload.from_name; delete payload.subject;
+      fetch('/api/doctors', {
+        method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(payload)
+      }).catch(function () {});
+    } catch (e) {}
+  });
+})();
+</script>
+<script src="/cookie-consent.js" defer></script>
+</body>
+</html>
