@@ -64,6 +64,12 @@ body { background: #9b9a99; color: #1a1a1a; font-family: 'Oxanium', sans-serif; 
 .link.featured h2, .link.featured p { color: #fff; }
 .link.featured p { opacity: 0.9; }
 .link.featured .arrow { color: #fff; }
+.link.dark { background: #1a1a1a; border-color: #1a1a1a; }
+@media (hover: hover) { .link.dark:hover { background: #1a1a1a; border-color: rgba(230,50,40,0.7); } }
+.link.dark .tag { color: #ff6a5e; }
+.link.dark h2, .link.dark p { color: #fff; }
+.link.dark p { opacity: 0.75; }
+.link.dark .arrow { color: #e63228; }
 footer { margin-top: 44px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.12em; color: rgba(26,26,26,0.45); line-height: 2; }
 </style>
 </head>
@@ -82,12 +88,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <nav class="links">
-    <a class="link" href="/curso" id="btn-aprender">
-      <div><span class="tag">{ CURSO DE IA }</span><h2>Quiero aprender</h2><p id="curso-precio">9,99 € para siempre · después 9,99 €/mes</p></div>
-      <span class="arrow">→</span>
-    </a>
     <a class="link featured" href="/valoracion" id="btn-valoracion">
       <div><span class="tag">{ VALORACIÓN }</span><h2>Quiero mi valoración</h2><p>Déjanos tu caso y te contactan para agendar</p></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="link dark" href="/doctors" id="btn-medico">
+      <div><span class="tag">{ PARA MÉDICOS }</span><h2>Soy médico: quiero más pacientes</h2><p>Contenido con IA que convierte tus redes en pacientes</p></div>
+      <span class="arrow">→</span>
+    </a>
+    <a class="link" href="/skool" id="btn-aprender">
+      <div><span class="tag">{ CURSO DE IA }</span><h2>Quiero aprender</h2><p id="curso-precio">9,99 € para siempre · después 9,99 €/mes</p></div>
       <span class="arrow">→</span>
     </a>
   </nav>
@@ -108,7 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var btnV = document.getElementById('btn-valoracion');
   btnV.href = base + (p ? '?p=' + p : '');
 
-  [['btn-aprender', 'aprender'], ['btn-valoracion', 'valoracion']].forEach(function (pair) {
+  [['btn-aprender', 'aprender'], ['btn-valoracion', 'valoracion'], ['btn-medico', 'medico']].forEach(function (pair) {
     var a = document.getElementById(pair[0]);
     a.addEventListener('click', function () {
       dl.push({ event: 'elige_click', choice: pair[1], doctor: d || '(general)', reel: p || '(none)', destino: a.getAttribute('href') });
