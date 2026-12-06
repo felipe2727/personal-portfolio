@@ -112,11 +112,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var d = (q.get('d') || '').toLowerCase().replace(/[^a-z-]/g, '');
   var p = (q.get('p') || '').replace(/\D/g, '').slice(0, 30);
 
-  /* «Quiero mi valoración»: d=patarroyo va a su formulario; cualquier otro caso, al general */
-  var destinos = { patarroyo: '/consultas-patarroyo' };
-  var base = destinos[d] || '/valoracion';
+  /* «Quiero mi valoración»: SIEMPRE al formulario general (decisión 5 dic); d queda solo como dato del evento */
   var btnV = document.getElementById('btn-valoracion');
-  btnV.href = base + (p ? '?p=' + p : '');
+  btnV.href = '/valoracion' + (p ? '?p=' + p : '');
 
   [['btn-aprender', 'aprender'], ['btn-valoracion', 'valoracion'], ['btn-medico', 'medico']].forEach(function (pair) {
     var a = document.getElementById(pair[0]);
