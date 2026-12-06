@@ -1,4 +1,7 @@
 {
+  "crons": [
+    { "path": "/api/curso", "schedule": "0 9 * * *" }
+  ],
   "redirects": [
     {
       "source": "/:path(.*)",
